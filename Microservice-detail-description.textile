@@ -16,9 +16,19 @@ While there is no single accepted definition for Microservices, for me, there ar
 How does Microservice Architecture look like?
 This is how a monolith would look like. One application for everything.  
 
-This is how the same application would look like when developed using Microservices Architecture.  
+                 *MovieApplication ==> LARGE_DB*
+
+This is how the same application would look like when developed using Microservices Architecture.
+
+*MovieService ==> DB1*
+*CustomerService ==> DB2*
+*ReviewService ==> DB3*
+*BookingService ==> DB4*
+*FareCalculationService ==> DB5*
 
 Microservice Architectures involve a number of small, well designed, components interacting with messages.  
+
+*Microservice1-->Microservice2-->Microservice3-->Microservice4-->Microservice5*
 
 *Advantages of Microservices*
 *Advantages*
